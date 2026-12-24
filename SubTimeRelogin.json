@@ -1,0 +1,27 @@
+{
+  "Author": "poi0827",
+  "Name": "SubTimeRelogin",
+  "Punchline": "自动登录 + 记录点卡/月卡剩余时间与游玩时长；默认仅在有月卡时自动登录：月卡直接登录进游戏，只有点卡只打开角色选择界面。",
+  "Description": "独立插件：\n1. 自动登录：首次启动自动进入角色选择界面，等你手动选一次角色并自动记住；之后回到标题界面或掉线/重开游戏按策略自动登录。策略：禁用 / 启用（总是登录进游戏） / 仅在有月卡时（默认：月卡有剩余就直接选中角色登录进游戏；只有点卡有剩余则只自动打开角色选择界面停下）。每次回到标题界面都会重新按策略尝试；切换策略立即生效。\n2. 点月卡与时长：登录时记录国服账号的月卡、点卡剩余时间，在服务器信息栏显示到期时间，悬停查看到期时间、剩余时长与本日/昨日/七日游玩时长；角色选择界面的剩余时长会换算成天/小时/分显示。",
+  "InternalName": "SubTimeRelogin",
+  "AssemblyVersion": "1.3.4.0",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "RepoUrl": "https://github.com/poi0827/SubTimeRelogin",
+  "Tags": [
+    "login",
+    "relogin",
+    "subscription",
+    "daily"
+  ],
+  "CategoryTags": [
+    "utility"
+  ],
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "LoadPriority": 0,
+  "CanUnloadAsync": false,
+  "AcceptsFeedback": true
+}

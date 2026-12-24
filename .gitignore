@@ -1,0 +1,8 @@
+bin/
+obj/
+build_tmp/
+.nuget_packages/
+.dotnet_home/
+tests/**/bin/
+tests/**/obj/
+*.user
